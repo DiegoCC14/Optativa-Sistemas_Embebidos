@@ -1,0 +1,43 @@
+﻿# Python: bytecode y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# Base de datos y datos locales
+*.sqlite3
+*.sqlite3-journal
+*.db
+media/
+
+# Archivos generados por Django
+staticfiles/
+*.log
+
+# Herramientas de desarrollo y pruebas
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+
+# Editores y sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
